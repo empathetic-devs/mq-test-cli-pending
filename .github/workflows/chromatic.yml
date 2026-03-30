@@ -20,7 +20,7 @@ jobs:
     name: Run Chromatic
     runs-on: ubuntu-latest
     steps:
-      - name: Output git info
+      - name: MERGE QUEUE INFO
         run: |
           if [ -n "${{ github.event.merge_group }}" ]; then
             echo "================================================"
